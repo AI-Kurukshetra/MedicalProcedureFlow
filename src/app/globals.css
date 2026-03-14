@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+:root {
+  --background: #eef2f8;
+  --foreground: #0f1f33;
+  --card: #ffffff;
+  --muted: #e4ebf5;
+  --border: #d4deea;
+  --primary: #124a84;
+  --primary-foreground: #ffffff;
+  --accent: #d9edff;
+  --brand-blue: #0f58ad;
+  --brand-blue-deep: #0d3f87;
+  --brand-purple: #7b3dff;
+  --brand-purple-deep: #5a24cb;
+  --brand-cyan: #00b8d4;
+  --success: #0e8857;
+  --warning: #c7791a;
+  --danger: #b42318;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 8% 10%, rgba(18, 74, 132, 0.2), transparent 33%),
+    radial-gradient(circle at 92% 8%, rgba(123, 61, 255, 0.16), transparent 30%),
+    linear-gradient(180deg, #f4f7fb 0%, #eef2f8 50%, #f8fbff 100%);
+  color: var(--foreground);
+}
+
+.brand-gradient {
+  background: linear-gradient(104deg, #1892da 0%, #4f61ff 48%, #7b3dff 100%);
+}
+
+.enterprise-card {
+  border: 1px solid #d4deea;
+  background: linear-gradient(180deg, #ffffff 0%, #fcfdff 100%);
+  box-shadow: 0 20px 56px rgba(15, 31, 51, 0.08);
+}
+
+.hero-mesh {
+  background:
+    radial-gradient(circle at 0% 0%, rgba(24, 146, 218, 0.16), transparent 40%),
+    radial-gradient(circle at 100% 0%, rgba(123, 61, 255, 0.2), transparent 45%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.86), rgba(255, 255, 255, 0.7));
+}
+
+.headline-font {
+  font-family: "Space Grotesk", "Manrope", sans-serif;
+}
+
+.glass-panel {
+  border: 1px solid rgba(211, 222, 235, 0.8);
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 14px 44px rgba(18, 37, 62, 0.1);
+}
+
+.tile-hover {
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease, background-color 220ms ease;
+}
+
+.tile-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 48px rgba(16, 40, 69, 0.14);
+  border-color: #bfd0e4;
+}
+
+.fade-rise {
+  animation: fadeRise 540ms ease both;
+}
+
+@keyframes fadeRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
